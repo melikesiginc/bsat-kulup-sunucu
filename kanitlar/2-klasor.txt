@@ -1,0 +1,2 @@
+drwxrwxr-x 2 lenovo kulup 4096 Dec  8 15:00 /srv/kulup
+kulup:x:1001:lenovo
