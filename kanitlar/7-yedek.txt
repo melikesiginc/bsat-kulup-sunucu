@@ -1,0 +1,4 @@
+total 4.0K
+-rw-r--r-- 1 lenovo lenovo 448 Dec 12 17:40 kulup-2026-12-12.tar.gz
+srv/kulup/
+srv/kulup/index.html
