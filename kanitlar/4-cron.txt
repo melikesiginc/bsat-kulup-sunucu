@@ -22,4 +22,4 @@
 # 
 # m h  dom mon dow
 */5 * * * * /home/lenovo/kulup-sunucu/duyuru.sh
--rwxr-xr-x 1 lenovo lenovo 544 Dec 12 15:16 duyuru.sh
+-rwxr-xr-x 1 lenovo lenovo 542 Dec 12 15:35 duyuru.sh
